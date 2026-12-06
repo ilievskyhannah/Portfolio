@@ -176,6 +176,11 @@ img {
   margin: 0 auto;
   padding: 0 32px;
 }
+/* Phones: the header and footer share the page's 16px gutter. At 32px the logo and menu button
+   (265px) plus padding came to 329px and pushed a 320px screen sideways. */
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+}
 
 .section {
   padding: 100px 0;
@@ -1906,6 +1911,7 @@ img {
 .v2-btn--outline:hover { background: var(--muted); }
 .v2-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .v2-actions { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 32px; border-top: 1px solid var(--border); }
+.v2-actions__next { margin-left: auto; } /* contact on the left, the next case study on the right */
 
 /* --- Meta row --- */
 .v2-meta {
@@ -2204,6 +2210,9 @@ body.v2-site { background: var(--background); }
 @media (max-width: 640px) {
   .v3 .v2-title { font-size: 32px; line-height: 36px; }
   .title-end::after { left: calc(100% - 8px); width: 84px; height: 26px; }
+  /* A long last word ("Commando") pushes the stroke past a 320px screen; clip it at the screen edge.
+     clip, not hidden: it makes no scroll container, so sticky children keep working */
+  .v2-page { overflow-x: clip; }
   .v3-highlights, .v3-held, .v3-bento__row--2, .v3-bento__row--3, .v3-journey { grid-template-columns: 1fr; }
   .v3-hl { padding: 20px; }
   .v3-hl__title { font-size: 18px; line-height: 26px; }
@@ -2370,3 +2379,13 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .v2-flow:not(.v2-flow--landscape) .v2-shot img,
 .v3-tile:not(.v3-tile--wide) .v2-shot:not(.v2-shot--cover) img,
 .v3-screens .v2-shot img { border-radius: 10.3% / 4.75%; }
+
+/* Touch screens: every tap target outside running text is at least 44px tall (design system s.11).
+   Gated by capability, not width, so mouse layouts do not change. */
+@media (pointer: coarse) {
+  .v2-btn { min-height: 44px; }
+  .nav-toggle { width: 44px; height: 44px; }
+  .footer-inner a { display: inline-flex; align-items: center; min-height: 44px; }
+  /* project links inside the skill chips: a bigger hit area without making the chip taller */
+  .home-chip a { padding-block: 15px; margin-block: -15px; }
+}
