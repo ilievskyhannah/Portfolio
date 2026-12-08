@@ -235,17 +235,24 @@
       </div>
     </section>
 
-    <!-- Studio: a few paintings. Put the photos in case-images/studio/ and replace each placeholder div with
-         <img src="case-images/studio/painting-N.jpg" alt="..." width="..." height="..." loading="lazy"> -->
+    <!-- Studio: two paintings and the exhibition, sized by their real proportions -->
     <section id="studio" class="home-studio" aria-labelledby="home-studio-h">
       <div class="v2-container">
         <h2 class="home-h2" id="home-studio-h">I also paint</h2>
-        <p class="home-studio__text">A few works from Bezalel and&nbsp;after.</p>
+        <p class="home-studio__text">Two of my paintings, and a look at an exhibition of my&nbsp;work.</p>
         <div class="home-studio__grid">
-          <figure class="home-studio__item"><div class="home-studio__slot">painting-1.jpg</div><figcaption>Title, year · Medium</figcaption></figure>
-          <figure class="home-studio__item"><div class="home-studio__slot">painting-2.jpg</div><figcaption>Title, year · Medium</figcaption></figure>
-          <figure class="home-studio__item"><div class="home-studio__slot">painting-3.jpg</div><figcaption>Title, year · Medium</figcaption></figure>
-          <figure class="home-studio__item"><div class="home-studio__slot">painting-4.jpg</div><figcaption>Title, year · Medium</figcaption></figure>
+          <figure class="home-studio__item home-studio__item--wide" style="--ar: 2000 / 895">
+            <img src="case-images/studio/all-seeing.jpg" srcset="case-images/studio/all-seeing-sm.jpg 1000w, case-images/studio/all-seeing.jpg 2000w" sizes="(max-width: 640px) 100vw, 1024px" alt="Oil painting of a red building's courtyard. Through its windows, models pose for drawing classes and people work at desks." width="2000" height="895" loading="lazy">
+            <figcaption>All seeing · Oil on canvas, 197 × 100&nbsp;cm</figcaption>
+          </figure>
+          <figure class="home-studio__item" style="--ar: 2000 / 1037">
+            <img src="case-images/studio/view.jpg" srcset="case-images/studio/view-sm.jpg 1000w, case-images/studio/view.jpg 2000w" sizes="(max-width: 640px) 100vw, 560px" alt="Oil painting of a life-drawing class seen between the model's legs, with students drawing at their desks." width="2000" height="1037" loading="lazy">
+            <figcaption>View · Oil on canvas, 200 × 114&nbsp;cm</figcaption>
+          </figure>
+          <figure class="home-studio__item" style="--ar: 1600 / 1067">
+            <img src="case-images/studio/exhibition.jpg" srcset="case-images/studio/exhibition-sm.jpg 800w, case-images/studio/exhibition.jpg 1600w" sizes="(max-width: 640px) 100vw, 440px" alt="My paintings hung in a white gallery hall with tall windows." width="1600" height="1067" loading="lazy">
+            <figcaption>From an exhibition of my&nbsp;work</figcaption>
+          </figure>
         </div>
       </div>
     </section>
