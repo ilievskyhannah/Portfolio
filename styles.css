@@ -2098,7 +2098,7 @@ body.v2-site { background: var(--background); }
 [data-theme="light"] .title-end::after { background-image: url("case-images/brand/brush-stroke-light@2x.png"); }
 
 /* --- Highlights: "Did you know?" + "What I'd do differently" (08 s4) --- */
-.v3-highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.v3-highlights { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .v3-hl {
   display: grid; gap: 8px; align-content: start; padding: 24px 28px; border-radius: 12px;
   background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--border);
