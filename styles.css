@@ -2191,9 +2191,10 @@ body.v2-site { background: var(--background); }
 .v3-tile__text { padding: 0 4px; font: 400 14px/22px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
 .v3-shot--top-left img { object-position: left top; }
 
-.v3-held { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.v3-held { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 .v3-held .v3-box { padding: 20px 24px; }
 .v3-held p:not(.v3-box__label) { margin-top: 8px; font: 400 15px/24px var(--font-sans); color: var(--foreground); text-wrap: pretty; }
+.v3-held p:first-child { margin-top: 0; }
 .v3-dd-note { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: baseline; }
 .v3-dd-note__label { font: 500 12px/20px var(--font-sans); color: var(--muted-foreground); white-space: nowrap; }
 .v3-dd-note p:not(.v3-dd-note__label) { font: 400 14px/22px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
@@ -2398,4 +2399,12 @@ body.home-page { background: var(--background); color: var(--foreground); }
   .footer-inner a { display: inline-flex; align-items: center; min-height: 44px; }
   /* project links inside the skill chips: a bigger hit area without making the chip taller */
   .home-chip a { padding-block: 15px; margin-block: -15px; }
+}
+
+/* Desktop: tighter hero so the first project card starts on the first screen (about 800px tall) */
+@media (min-width: 901px) {
+  .home { padding-top: calc(32px + var(--v2-nav-h, 72px)); }
+  .home-intro__grid { grid-template-columns: minmax(0, 1fr) 300px; }
+  .home-portrait { width: 300px; }
+  .home-work { margin-top: -40px; }
 }
