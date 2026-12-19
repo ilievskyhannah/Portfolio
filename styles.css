@@ -2439,3 +2439,4 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .v3-artifact--lead { margin-bottom: 32px; }
 .v2-decision--image .v3-artifact .v2-shot { height: auto; }
 .v3-artifact .v2-shot img { border-radius: 0 !important; }
+.v3-artifact--after { margin: 32px 0; }
