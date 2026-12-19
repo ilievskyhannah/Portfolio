@@ -2420,7 +2420,6 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .v3-artifact .v2-shot { padding: 0; }
 .v3-artifact .v2-shot img { width: 100%; height: auto; max-height: none; cursor: zoom-in; }
 .v3-artifact figcaption { font: 400 14px/22px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
-.v2-decision--image .v3-artifact { grid-column: 1 / -1; }
 
 /* research synthesis table */
 .v3-themes { width: 100%; border-collapse: collapse; font: 400 15px/24px var(--font-sans); }
@@ -2436,7 +2435,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
   .v3-themes tr:last-child { border-bottom: 0; }
   .v3-themes td { padding: 0; border: 0; width: auto !important; }
 }
-.v3-artifact--lead { margin-bottom: 32px; }
-.v2-decision--image .v3-artifact .v2-shot { height: auto; }
 .v3-artifact .v2-shot img { border-radius: 0 !important; }
 .v3-artifact--after { margin: 32px 0; }
+/* frame the tall phone screen on the error report; the lightbox shows all of it */
+.v2-decision--image .v3-shot--error img { object-position: center 62%; }
