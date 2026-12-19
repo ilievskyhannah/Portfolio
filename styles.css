@@ -2231,8 +2231,9 @@ body.v2-site { background: var(--background); }
   .v3-dd-note { grid-template-columns: 1fr; gap: 2px; }
 }
 
-/* O.T AI decision 03: the 740x720 Peer Feedback crop gets a taller frame (08 s7) */
-.v3 .v2-decision--image .v2-shot--cover.v3-shot--tall { height: auto; aspect-ratio: 740 / 720; }
+/* O.T AI decision 03: the Peer Feedback crop sits whole inside the standard card frame */
+.v3 .v2-decision--image .v2-shot--cover.v3-shot--tall { padding: 12px; }
+.v3 .v2-decision--image .v3-shot--tall img { width: auto; height: 100%; max-width: 100%; object-fit: contain; border-radius: 10px; }
 
 /* QA: no single word alone on a stat label line; on phones narrower than 380px the
    longest title (Facts Commando) keeps its stroke inside the content area */
