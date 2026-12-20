@@ -91,7 +91,7 @@
   <!-- ==========================================================================
        v3 CASE STUDY (handoff 08). The old Full process page stays, unlinked.
        ========================================================================== -->
-  <div class="v2-page v2-page--under-nav v3">
+  <div class="v2-page v2-page--under-nav v3 v3--mri">
     <div class="v2-container">
 
       <div class="v2-topbar">
@@ -135,24 +135,20 @@
           <div class="v2-stat"><p class="v2-stat__label">Returning sessions</p><p class="v2-stat__value">30%</p><p class="v2-stat__note">Microsoft Clarity · last 30&nbsp;days</p></div>
         </section>
 
-        <!-- Highlights -->
-        <section class="v3-highlights" aria-label="Key finding">
-          <div class="v3-hl v3-hl--know">
-            <p class="v3-hl__label">What I found</p>
-            <h2 class="v3-hl__title">Researchers couldn't book scan time without calling the&nbsp;director.</h2>
-            <p>Every researcher who wanted scan time called or emailed him, and he explained it from the start each time. Now the onboarding answers instead of&nbsp;him.</p>
-          </div>
-        </section>
-
         <!-- 01 The problem -->
         <section class="v3-chapter" aria-labelledby="mri-ch1">
           <h2 class="v3-chapter__head" id="mri-ch1"><span class="v3-chapter__title">The problem</span></h2>
-          <p class="v3-chapter__text">The old site was a page inside the university portal, hard to find and easy to leave. Researchers, me included, gave up on it quickly. To buy or book scan time, they had to call or email the director, who explained it to each of&nbsp;them.</p>
+          <p class="v3-chapter__text">The old site was a page inside the university portal, hard to find and easy to leave. Researchers, me included, gave up on it&nbsp;quickly.</p>
 
-          <div class="v3-dd is-open">
-            <button class="v3-dd__bar" id="mri-dd1-bar" type="button" aria-expanded="true" aria-controls="mri-dd1"><span class="v3-dd__text"><span class="v3-dd__hook">What booking scan time looked like before</span><span class="v3-dd__meta">Old site</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+          <div class="v3-hl v3-hl--know">
+            <p class="v3-hl__label">What I found</p>
+            <h3 class="v3-hl__title">Researchers couldn't book scan time without calling the&nbsp;director.</h3>
+            <p>Each of them called or emailed him, and he explained it from the start every&nbsp;time.</p>
+          </div>
+
+          <div class="v3-dd">
+            <button class="v3-dd__bar" id="mri-dd1-bar" type="button" aria-expanded="false" aria-controls="mri-dd1"><span class="v3-dd__text"><span class="v3-dd__hook">What booking scan time looked like before</span><span class="v3-dd__meta">Old site</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
             <div class="v3-dd__panel" id="mri-dd1" role="region" aria-labelledby="mri-dd1-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
-              <p class="v3-dd__intro">The old site was a page inside the university&nbsp;portal.</p>
               <ul class="v3-oldsite">
                 <li><img class="zoomable" src="mri-old-site-home.png" alt="The old MRI Center page in the university portal: news and links" data-cap="The old homepage" data-group="mri-old" width="1600" height="1000" loading="lazy"><p class="v3-screens__cap">The homepage: news and links, with no way to book or&nbsp;buy.</p></li>
                 <li><img class="zoomable" src="mri-old-site-booking.png" alt="The old booking page on a separate system" data-cap="The old booking page" data-group="mri-old" width="1600" height="1000" loading="lazy"><p class="v3-screens__cap">Booking lived on a separate system page, with no guidance on what to do&nbsp;there.</p></li>
@@ -167,21 +163,23 @@
           <p class="v3-hint">Tap any screen to enlarge&nbsp;it.</p>
           <div class="v2-decisions">
 
-            <article class="v2-decision">
-              <h3 class="v2-decision__title">A walkthrough researchers click through</h3>
-              <dl class="v3-fc">
-                <div class="v3-fc__row"><dt>Found</dt><dd>Researchers needed to finish the purchase and booking themselves, without calling&nbsp;anyone.</dd></div>
-                <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>A 7-step onboarding that walks them through both. Anyone who used to call the director is sent there&nbsp;instead.</dd></div>
-              </dl>
-              <ol class="v2-flow v2-flow--landscape">
-                <li class="v2-flow__step"><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-homepage-new.png" alt="MRI Center homepage with the booking buttons" data-cap="From the homepage" width="960" height="454" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">1</span>From the homepage</p></li>
-                <li class="v2-flow__arrow" aria-hidden="true"></li>
-                <li class="v2-flow__step"><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-onboarding-step1.png" alt="Onboarding step 1 of 7: log in to the university portal" data-cap="Step 1: log in" width="950" height="454" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">2</span>Step 1: log in</p></li>
-                <li class="v2-flow__arrow" aria-hidden="true"></li>
-                <li class="v2-flow__step"><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-onboarding-step7.png" alt="Onboarding step 7 of 7: enter account details and purchase the scan" data-cap="Step 7: purchase" width="954" height="454" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">3</span>Step 7: purchase</p></li>
+            <!-- The main decision -->
+            <article class="v2-decision v3-lead v3-lead--wide">
+              <div class="v3-lead__text">
+                <h3 class="v2-decision__title">A walkthrough researchers click through</h3>
+                <dl class="v3-fc">
+                  <div class="v3-fc__row"><dt>Found</dt><dd>Researchers needed to finish the purchase and booking themselves, without calling&nbsp;anyone.</dd></div>
+                  <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>A 7-step onboarding that walks them through both. Anyone who used to call the director is sent there&nbsp;instead.</dd></div>
+                </dl>
+              </div>
+              <ol class="v3-lead__steps">
+                <li><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-homepage-new.png" alt="MRI Center homepage with the booking buttons" data-cap="From the homepage" width="960" height="454" loading="lazy"></div><p class="v2-flow__label">From the homepage</p></li>
+                <li><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-onboarding-step1.png" alt="Onboarding step 1 of 7: log in to the university portal" data-cap="Step 1: log in" width="950" height="454" loading="lazy"></div><p class="v2-flow__label">Step 1: log in</p></li>
+                <li class="v3-lead__main"><div class="v2-shot v2-shot--cover"><img class="zoomable" src="mri-onboarding-step7.png" alt="Onboarding step 7 of 7: enter account details and purchase the scan" data-cap="Step 7: purchase" width="954" height="454" loading="lazy"></div><p class="v2-flow__label">Step 7: purchase</p></li>
               </ol>
             </article>
 
+            <!-- Two smaller decisions -->
             <article class="v2-decision v2-decision--image">
               <div>
                 <h3 class="v2-decision__title">Media built from real sources</h3>
@@ -203,11 +201,6 @@
 
           </div>
 
-          <figure class="v3-artifact v3-artifact--after">
-            <div class="v2-shot"><img class="zoomable" src="case-images/mri-design-tokens.png" alt="Design tokens: type sizes for wide, desktop, tablet and mobile, brand colors, button states, backgrounds and a spacing scale from 8 to 120 pixels" data-cap="Design tokens" width="2520" height="1780" loading="lazy"></div>
-            <figcaption>The design tokens I set up for the site: type sizes for 4 screen widths, colors, button states and a spacing&nbsp;scale.</figcaption>
-          </figure>
-
           <div class="v3-dd">
             <button class="v3-dd__bar" id="mri-dd2-bar" type="button" aria-expanded="false" aria-controls="mri-dd2"><span class="v3-dd__text"><span class="v3-dd__hook">Every step, from login to purchase</span><span class="v3-dd__meta">7 steps</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
             <div class="v3-dd__panel" id="mri-dd2" role="region" aria-labelledby="mri-dd2-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
@@ -215,20 +208,27 @@
               <div class="v3-fullflow" tabindex="0" role="group" aria-label="All 7 onboarding steps (scrolls sideways on small screens)"><img src="mri-onboarding-fullflow.png" alt="All 7 onboarding steps, from logging in with university credentials to purchasing scan time" width="1920" height="7381" loading="lazy"></div>
             </div></div></div>
           </div>
+
+          <div class="v3-dd">
+            <button class="v3-dd__bar" id="mri-dd4-bar" type="button" aria-expanded="false" aria-controls="mri-dd4"><span class="v3-dd__text"><span class="v3-dd__hook">The design tokens behind the site</span><span class="v3-dd__meta">Type, color, buttons, spacing</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="v3-dd__panel" id="mri-dd4" role="region" aria-labelledby="mri-dd4-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
+              <figure class="v3-artifact">
+            <div class="v2-shot"><img class="zoomable" src="case-images/mri-design-tokens.png" alt="Design tokens: type sizes for wide, desktop, tablet and mobile, brand colors, button states, backgrounds and a spacing scale from 8 to 120 pixels" data-cap="Design tokens" width="2520" height="1780" loading="lazy"></div>
+            <figcaption>The design tokens I set up for the site: type sizes for 4 screen widths, colors, button states and a spacing&nbsp;scale.</figcaption>
+          </figure>
+            </div></div></div>
+          </div>
         </section>
 
         <!-- 03 What held -->
         <section class="v3-chapter" aria-labelledby="mri-ch3">
           <h2 class="v3-chapter__head" id="mri-ch3"><span class="v3-chapter__title">What held</span></h2>
-          <p class="v3-chapter__text">The new site stands on its own. About 140 people a month use it, 30% come back, and the booking pages are the most visited after the&nbsp;homepage.</p>
+          <p class="v3-chapter__text">The booking pages are the most visited after the homepage (125 visits): 24 to scan purchase and 21 to BookitLab, in 30&nbsp;days.</p>
 
-          <div class="v3-dd is-open">
-            <button class="v3-dd__bar" id="mri-dd3-bar" type="button" aria-expanded="true" aria-controls="mri-dd3"><span class="v3-dd__text"><span class="v3-dd__hook">Which pages people actually use</span><span class="v3-dd__meta">Microsoft Clarity · 30 days</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+          <div class="v3-dd">
+            <button class="v3-dd__bar" id="mri-dd3-bar" type="button" aria-expanded="false" aria-controls="mri-dd3"><span class="v3-dd__text"><span class="v3-dd__hook">How I counted the visits</span><span class="v3-dd__meta">Microsoft Clarity · 30 days</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
             <div class="v3-dd__panel" id="mri-dd3" role="region" aria-labelledby="mri-dd3-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
-              <div class="v3-held">
-                <div class="v3-box"><p>Scan purchase (24 visits) and BookitLab (21) come right after the homepage (125). Visitors arrive from TAU sites and&nbsp;israel-cores.org.</p></div>
-              </div>
-              <div class="v3-dd-note"><p class="v3-dd-note__label">Bots excluded</p><p>182 sessions from about 140 people in 30 days, 30% of them returning. I also watch session recordings to see how people use the&nbsp;site. Clarity filtered out another 323 bot sessions, which is why I don't use the larger Wix numbers. The old site had no analytics of its own, so there is nothing to compare&nbsp;with.</p></div>
+              <p class="v3-dd__intro">There were 182 sessions from about 140 people, arriving from TAU sites and israel-cores.org. Clarity filtered out another 323 bot sessions, which is why I don't use the larger Wix numbers. The old site had no analytics of its own, so there is nothing to compare&nbsp;with.</p>
             </div></div></div>
           </div>
         </section>
