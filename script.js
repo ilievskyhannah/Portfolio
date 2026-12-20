@@ -47,17 +47,41 @@ document.addEventListener('DOMContentLoaded', () => {
   const navToggleBtn = document.getElementById('nav-toggle');
 
   if (navToggleBtn && navbarWrapper) {
-    navToggleBtn.addEventListener('click', () => {
-      const isOpen = navbarWrapper.classList.toggle('nav-open');
-      navToggleBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-    });
+    const setMenu = (open) => {
+      navbarWrapper.classList.toggle('nav-open', open);
+      navToggleBtn.setAttribute('aria-expanded', String(open));
+      navToggleBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
 
-    navbarWrapper.querySelectorAll('.nav-link').forEach((link) => {
-      link.addEventListener('click', () => {
-        navbarWrapper.classList.remove('nav-open');
-        navToggleBtn.setAttribute('aria-expanded', 'false');
-      });
+    navToggleBtn.addEventListener('click', () => setMenu(!navbarWrapper.classList.contains('nav-open')));
+    navbarWrapper.querySelectorAll('.nav-link').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('click', (e) => { if (!navbarWrapper.contains(e.target)) setMenu(false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && navbarWrapper.classList.contains('nav-open')) { setMenu(false); navToggleBtn.focus(); }
     });
+  }
+
+  /* --------------------------------------------------------------------------
+     2c. Home: the menu marks the section being read
+     -------------------------------------------------------------------------- */
+  const spied = [...document.querySelectorAll('.nav-link[href^="#"]')]
+    .map((link) => ({ link, section: document.querySelector(link.getAttribute('href')) }))
+    .filter((x) => x.section);
+
+  if (spied.length) {
+    const spy = () => {
+      const line = window.innerHeight * 0.4;
+      const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+      const passed = spied.filter((x) => x.section.getBoundingClientRect().top <= line);
+      const current = atEnd ? spied[spied.length - 1] : passed[passed.length - 1];
+      spied.forEach((x) => {
+        x.link.classList.toggle('active', x === current);
+        if (x === current) x.link.setAttribute('aria-current', 'true'); else x.link.removeAttribute('aria-current');
+      });
+    };
+    window.addEventListener('scroll', spy, { passive: true });
+    window.addEventListener('resize', spy);
+    spy();
   }
 
   /* --------------------------------------------------------------------------
@@ -488,3 +512,121 @@ document.querySelectorAll('.v3-dd__bar').forEach(function (bar) {
     dd.classList.toggle('is-open', open);
   });
 });
+
+/* --------------------------------------------------------------------------
+   Image viewer: one copy for all case studies. Works with mouse, touch and keyboard.
+   -------------------------------------------------------------------------- */
+(function () {
+  var all = [].slice.call(document.querySelectorAll('.zoomable'));
+  if (!all.length) return;
+
+  var arrow = function (d) { return '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'; };
+  var lb = document.createElement('div');
+  lb.className = 'lb';
+  lb.setAttribute('role', 'dialog');
+  lb.setAttribute('aria-modal', 'true');
+  lb.setAttribute('aria-label', 'Image viewer');
+  lb.innerHTML = '<button type="button" class="lb__btn lb__close" aria-label="Close">' + arrow('M5 5l10 10M15 5L5 15') + '</button>' +
+    '<div class="lb__stage"><img alt=""></div><p class="lb__cap"></p>' +
+    '<div class="lb__bar"><button type="button" class="lb__btn lb__prev" aria-label="Previous image">' + arrow('M12 4l-6 6 6 6') + '</button>' +
+    '<span class="lb__count" aria-live="polite"></span>' +
+    '<button type="button" class="lb__btn lb__next" aria-label="Next image">' + arrow('M8 4l6 6-6 6') + '</button></div>';
+  document.body.appendChild(lb);
+
+  var q = function (s) { return lb.querySelector(s); };
+  var img = q('img'), cap = q('.lb__cap'), count = q('.lb__count'), closeBtn = q('.lb__close');
+  var group = [], cur = 0, opener = null;
+
+  function show(k) {
+    cur = (k + group.length) % group.length;
+    var el = group[cur];
+    img.src = el.currentSrc || el.src;
+    img.alt = el.alt || '';
+    cap.textContent = el.dataset.cap || '';
+    count.textContent = (cur + 1) + ' / ' + group.length;
+  }
+  function open(el) {
+    opener = el;
+    group = el.dataset.group ? all.filter(function (x) { return x.dataset.group === el.dataset.group; }) : all.filter(function (x) { return !x.dataset.group; });
+    lb.classList.toggle('lb--single', group.length < 2);
+    show(group.indexOf(el));
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function close() {
+    lb.classList.remove('on');
+    document.body.style.overflow = '';
+    if (opener) opener.focus({ preventScroll: true });
+  }
+
+  all.forEach(function (el) {
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', 'Enlarge: ' + (el.alt || el.dataset.cap || 'image'));
+    el.addEventListener('click', function () { open(el); });
+    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); open(el); } });
+  });
+  closeBtn.addEventListener('click', close);
+  q('.lb__prev').addEventListener('click', function () { show(cur - 1); });
+  q('.lb__next').addEventListener('click', function () { show(cur + 1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb || e.target === q('.lb__stage')) close(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') show(cur + 1);
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'Tab') { // focus stays inside the viewer
+      var f = [].slice.call(lb.querySelectorAll('button')).filter(function (b) { return b.offsetParent !== null || b === closeBtn; });
+      var i = f.indexOf(document.activeElement);
+      e.preventDefault();
+      f[(i + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus();
+    }
+  });
+
+  var sx = null;
+  lb.addEventListener('touchstart', function (e) { sx = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (sx === null) return;
+    var d = e.changedTouches[0].clientX - sx;
+    if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1));
+    sx = null;
+  }, { passive: true });
+})();
+
+/* --------------------------------------------------------------------------
+   Email links: say what is happening, and offer the address when no email app opens
+   -------------------------------------------------------------------------- */
+(function () {
+  var links = document.querySelectorAll('a[href^="mailto:"]');
+  if (!links.length) return;
+  var box = document.createElement('div');
+  box.className = 'notice v3';
+  box.hidden = true;
+  box.innerHTML = '<span role="status"></span><button type="button" class="v2-btn v2-btn--outline">Copy address</button>';
+  document.body.appendChild(box);
+  var text = box.querySelector('span'), btn = box.querySelector('button'), address = '', timer;
+
+  function hideIn(ms) {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (box.matches(':hover') || box.contains(document.activeElement)) hideIn(3000); else box.hidden = true;
+    }, ms);
+  }
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      address = a.getAttribute('href').replace('mailto:', '').split('?')[0];
+      box.hidden = false;
+      btn.hidden = false;
+      btn.style.display = '';
+      text.textContent = "Opening your email app. Nothing happened?";
+      hideIn(10000);
+    });
+  });
+  btn.addEventListener('click', function () {
+    var done = function (msg, ok) { text.textContent = msg; if (ok) { btn.style.display = 'none'; } hideIn(4000); };
+    if (!navigator.clipboard) return done("Couldn't copy here. Find the address in my CV.");
+    navigator.clipboard.writeText(address).then(function () { done('Address copied', true); }, function () { done("Couldn't copy here. Find the address in my CV."); });
+  });
+})();

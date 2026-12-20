@@ -32,6 +32,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   
   <!-- Stylesheets -->
+  <!-- Saved theme before the first paint, so the page never flashes the other one -->
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="stylesheet" href="styles.css">
   
   <!-- JavaScript -->
@@ -69,13 +71,13 @@
           <span class="brand-logo-text">Hannah Ilievsky</span>
         </a>
 
-        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="nav-toggle__open" d="M3 6h14M3 10h14M3 14h14"/><path class="nav-toggle__close" d="M5 5l10 10M15 5L5 15"/></svg></button>
 
-        <div class="nav-menu">
-          <a href="#work" class="nav-link active">Work</a>
+        <div class="nav-menu" id="nav-menu">
+          <a href="#work" class="nav-link">Work</a>
           <a href="#about" class="nav-link">About</a>
           <a href="#contact" class="nav-link">Contact</a>
-          <a href="Hannah-Ilievsky-CV.pdf" class="nav-link" download>CV</a>
+          <a href="Hannah-Ilievsky-CV.pdf" class="nav-link" download>Download CV</a>
         </div>
 
         <div class="nav-actions">
@@ -249,19 +251,6 @@
       </div>
     </section>
 
-    <!-- Let's talk: the email address is never shown as text -->
-    <section id="contact" class="home-contact" aria-labelledby="home-contact-h">
-      <div class="v2-container">
-        <h2 class="home-h2" id="home-contact-h">Let's talk</h2>
-        <p class="home-contact__text">Open to full-time product designer&nbsp;roles.</p>
-        <div class="home-cta">
-          <a class="v2-btn v2-btn--primary" href="mailto:ilievskyhannah@gmail.com">Email me</a>
-          <a class="v2-btn v2-btn--outline" href="https://www.linkedin.com/in/hannahilievsky/" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="v2-btn v2-btn--outline" href="Hannah-Ilievsky-CV.pdf" download>Download CV</a>
-        </div>
-      </div>
-    </section>
-
     <!-- Studio: one painting and the exhibition, side by side at one height -->
     <section id="studio" class="home-studio" aria-labelledby="home-studio-h">
       <div class="v2-container">
@@ -276,6 +265,19 @@
             <img src="case-images/studio/exhibition.jpg" srcset="case-images/studio/exhibition-sm.jpg 800w, case-images/studio/exhibition.jpg 1600w" sizes="(max-width: 640px) 100vw, 440px" alt="My paintings hung in a white gallery hall with tall windows." width="1600" height="1067" loading="lazy">
             <figcaption>From an exhibition of my&nbsp;work</figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Let's talk: the email address is never shown as text -->
+    <section id="contact" class="home-contact" aria-labelledby="home-contact-h">
+      <div class="v2-container">
+        <h2 class="home-h2" id="home-contact-h">Let's talk</h2>
+        <p class="home-contact__text">Open to full-time product designer&nbsp;roles.</p>
+        <div class="home-cta">
+          <a class="v2-btn v2-btn--primary" href="mailto:ilievskyhannah@gmail.com">Email me</a>
+          <a class="v2-btn v2-btn--outline" href="https://www.linkedin.com/in/hannahilievsky/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="v2-btn v2-btn--outline" href="Hannah-Ilievsky-CV.pdf" download>Download CV</a>
         </div>
       </div>
     </section>
