@@ -2326,6 +2326,13 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .home-card__stats dd { margin: 0; font: 700 20px/28px var(--font-sans); color: var(--accent); white-space: nowrap; }
 .home-card__more { font: 500 14px/20px var(--font-sans); color: var(--foreground); }
 
+/* --- Recommendations --- */
+.home-recs__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.home-rec { display: flex; flex-direction: column; justify-content: space-between; gap: 16px; margin: 0; padding: 24px; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+.home-rec__quote { margin: 0; font: 500 18px/28px var(--font-sans); letter-spacing: -0.01em; color: var(--foreground); text-wrap: pretty; }
+.home-rec__by { font: 400 14px/20px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
+@media (max-width: 900px) { .home-recs__grid { grid-template-columns: 1fr; gap: 16px; } }
+
 /* --- About + Let's talk --- */
 .home-about__lead { max-width: 880px; font: 400 18px/30px var(--font-sans); color: var(--foreground); text-wrap: pretty; }
 .home-about__text { max-width: 880px; margin-top: 16px; font: 400 15px/26px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
