@@ -2755,12 +2755,10 @@ a:focus-visible { border-radius: 4px; }
 
 /* ==========================================================================
    Button hover states, clearly visible
-   Laptops with a touch screen report touch as the main pointer, so hover is
-   gated by any-hover (a mouse or trackpad is present), not by hover.
+   Buttons are not gated by a hover media query: some laptops report no hover
+   even with a mouse. On a phone a tapped button leaves the page anyway.
    ========================================================================== */
-:root { --accent-strong-hover: #4F6BBA; }            /* dark: lighter, white text 5.1:1 */
-[data-theme="light"] { --accent-strong-hover: #324A8C; } /* light: darker, white text 8.4:1 */
-@media (any-hover: hover) and (any-pointer: fine) {
-  .v2-btn--primary:hover, .v3 .v2-btn--primary:hover { opacity: 1; background: var(--accent-strong-hover); }
-  .v2-btn--outline:hover, .v3 .v2-btn--outline:hover { background: var(--muted); border-color: var(--foreground); }
-}
+:root { --accent-strong-hover: #5470C0; --btn-outline-hover: #3F3F46; }            /* dark: white on blue 4.7:1 */
+[data-theme="light"] { --accent-strong-hover: #2B3F75; --btn-outline-hover: #D6D0C6; } /* light: white on blue 10.1:1 */
+.v2-btn--primary:hover, .v3 .v2-btn--primary:hover { opacity: 1; background: var(--accent-strong-hover); }
+.v2-btn--outline:hover, .v3 .v2-btn--outline:hover { background: var(--btn-outline-hover); border-color: var(--foreground); }
