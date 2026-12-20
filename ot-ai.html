@@ -91,7 +91,7 @@
   <!-- ==========================================================================
        v3 CASE STUDY (handoff 08). The old Full process page stays, unlinked.
        ========================================================================== -->
-  <div class="v2-page v2-page--under-nav v3">
+  <div class="v2-page v2-page--under-nav v3 v3--ot">
     <div class="v2-container">
 
       <nav class="v2-breadcrumb" aria-label="Breadcrumb">
@@ -127,18 +127,9 @@
 
         <!-- Stats -->
         <section class="v2-stats" aria-label="Results">
-          <div class="v2-stat"><p class="v2-stat__label">Product direction</p><p class="v2-stat__value">Answer bot → reflective AI</p><p class="v2-stat__note">Built as a ChatGPT agent on my&nbsp;findings</p></div>
-          <div class="v2-stat"><p class="v2-stat__label">Real conversations evaluated</p><p class="v2-stat__value">36</p><p class="v2-stat__note">Against 8 clinical&nbsp;rubrics</p></div>
+          <div class="v2-stat"><p class="v2-stat__label">Product direction</p><p class="v2-stat__value">Answer engine → reflective AI</p><p class="v2-stat__note">Built as a ChatGPT agent, based on my&nbsp;findings</p></div>
+          <div class="v2-stat"><p class="v2-stat__label">Real conversations evaluated</p><p class="v2-stat__value">36</p><p class="v2-stat__note">By me, with Claude, against 8 clinical&nbsp;rubrics</p></div>
           <div class="v2-stat"><p class="v2-stat__label">In-depth interviews</p><p class="v2-stat__value">7</p><p class="v2-stat__note">Designed, ran and transcribed&nbsp;myself</p></div>
-        </section>
-
-        <!-- Highlights -->
-        <section class="v3-highlights" aria-label="Key finding">
-          <div class="v3-hl v3-hl--know">
-            <p class="v3-hl__label">What I found</p>
-            <h2 class="v3-hl__title">Therapists didn't want answers. They wanted help&nbsp;thinking.</h2>
-            <p>The team planned an answer engine. In my interviews, therapists asked for an AI that "leads to investigation". So the AI&nbsp;asks.</p>
-          </div>
         </section>
 
         <!-- 01 The problem -->
@@ -146,8 +137,14 @@
           <h2 class="v3-chapter__head" id="ot-ch1"><span class="v3-chapter__title">The problem</span></h2>
           <p class="v3-chapter__text">The team assumed junior therapists lacked knowledge and needed fast answers. The real problem was isolation: therapists at every level, some with almost 20 years' experience, can't discuss patients with anyone, so they work through hard cases&nbsp;alone.</p>
 
-          <div class="v3-dd is-open">
-            <button class="v3-dd__bar" id="ot-dd1-bar" type="button" aria-expanded="true" aria-controls="ot-dd1"><span class="v3-dd__text"><span class="v3-dd__hook">The therapist who asked for an AI that asks</span><span class="v3-dd__meta">7 interviews · quotes</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+          <div class="v3-hl v3-hl--know">
+            <p class="v3-hl__label">What I found</p>
+            <h3 class="v3-hl__title">Therapists didn't want answers. They wanted help&nbsp;thinking.</h3>
+            <p>In my interviews, they asked for an AI that "leads to&nbsp;investigation".</p>
+          </div>
+
+          <div class="v3-dd">
+            <button class="v3-dd__bar" id="ot-dd1-bar" type="button" aria-expanded="false" aria-controls="ot-dd1"><span class="v3-dd__text"><span class="v3-dd__hook">How I learned what therapists wanted</span><span class="v3-dd__meta">7 interviews · quotes</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
             <div class="v3-dd__panel" id="ot-dd1" role="region" aria-labelledby="ot-dd1-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
               <p class="v3-dd__intro">The committee wanted survey answers, and the team felt the survey, group sessions and workshops were enough. I pushed for interviews, then designed, ran and transcribed them myself. I also did card sorting and showed early ideas of the&nbsp;screens.</p>
               <div class="v2-stats">
@@ -156,9 +153,8 @@
                 <div class="v2-stat"><p class="v2-stat__label">Main clinical themes</p><p class="v2-stat__value">4</p><p class="v2-stat__note">Narrowed from many, with the&nbsp;researchers</p></div>
               </div>
               <figure class="v3-box">
-                <figcaption class="v3-box__label">Participant #2</figcaption>
-                <blockquote class="v3-quote">“If I tell it a patient just walked in in a bad mood, what do I do, how would it know what to answer? There are so many solutions. So I think it should ask me&nbsp;questions.”</blockquote>
-                <p class="v3-quote__note">The idea that the AI should ask came from the therapists&nbsp;themselves.</p>
+                <figcaption class="v3-box__label">Participant #7</figcaption>
+                <blockquote class="v3-quote">“You're not spoon-feeding me, you're moving me&nbsp;forward.”</blockquote>
               </figure>
               <div class="v3-box v3-findings">
                 <h3 class="v3-findings__title">What the research found, and what each finding led&nbsp;to</h3>
@@ -191,48 +187,55 @@
           <p class="v3-hint">These screens are an app concept. What was built is a ChatGPT agent. Tap any screen to enlarge&nbsp;it.</p>
           <div class="v2-decisions">
 
-            <article class="v2-decision">
-              <h3 class="v2-decision__title">Start every session from a clinical theme</h3>
-              <dl class="v3-fc">
-                <div class="v3-fc__row"><dt>Found</dt><dd>The group sessions showed that many difficulties came down to 4 main clinical&nbsp;themes.</dd></div>
-                <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>Each session starts with picking a theme, so the conversation has a focus from the first&nbsp;message.</dd></div>
-              </dl>
-              <ol class="v2-flow">
-                <li class="v2-flow__step"><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-feed-of-themes.png" alt="Feed of Themes: the clinical themes a therapist can start from" data-cap="Pick a theme" width="430" height="932" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">1</span>Pick a theme</p></li>
-                <li class="v2-flow__arrow" aria-hidden="true"></li>
-                <li class="v2-flow__step"><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-knowledge-share.png" alt="Knowledge Share: a case shared in the chosen theme" data-cap="A case in that theme" width="430" height="932" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">2</span>A case in that theme</p></li>
-                <li class="v2-flow__arrow" aria-hidden="true"></li>
-                <li class="v2-flow__step"><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-chat.png?v=2x" alt="Chat with Amanda, the reflective AI" data-cap="Chat with Amanda" width="430" height="932" loading="lazy"></div><p class="v2-flow__label"><span class="v2-dot">3</span>Chat with Amanda</p></li>
-              </ol>
+            <!-- The main decision -->
+            <article class="v2-decision v3-lead v3-lead--quote">
+              <div class="v3-lead__text">
+                <h3 class="v2-decision__title">An AI that asks therapists questions</h3>
+                <dl class="v3-fc">
+                  <div class="v3-fc__row"><dt>Found</dt><dd>Every case has many possible solutions, so one ready answer wouldn't&nbsp;help.</dd></div>
+                  <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>We dropped the answer engine. The AI, called Amanda, responds with reflective&nbsp;questions.</dd></div>
+                </dl>
+              </div>
+              <figure class="v3-lead__quote">
+                <figcaption class="v3-box__label">Participant #2</figcaption>
+                <blockquote class="v3-quote">“If I tell it a patient just walked in in a bad mood, what do I do, how would it know what to answer? There are so many solutions. So I think it should ask me&nbsp;questions.”</blockquote>
+              </figure>
+              <div class="v3-lead__main">
+                <div class="v2-shot"><img class="zoomable" src="case-images/ot-decision-02-questions@2x.png" alt="Chat with Amanda: Amanda asks what matters to the patient, whether there is anything he still agrees to do, and what in that makes him say yes" data-cap="A real conversation, shown in the app concept" width="388" height="686" loading="lazy"></div>
+                <p class="v2-flow__label">A real conversation, shown in the app&nbsp;concept</p>
+              </div>
             </article>
 
-            <article class="v2-decision">
-              <h3 class="v2-decision__title">An AI that asks therapists questions</h3>
-              <dl class="v3-fc">
-                <div class="v3-fc__row"><dt>Found</dt><dd>Therapists asked for help thinking a case through. As participant #7 put it: "You're not spoon-feeding me, you're moving me&nbsp;forward."</dd></div>
-                <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>We dropped the planned answer search engine. The AI responds with reflective&nbsp;questions.</dd></div>
-              </dl>
-            </article>
-
-            <article class="v2-decision v2-decision--image">
-              <div>
+            <!-- Two smaller decisions -->
+            <div class="v3-minor">
+              <article class="v2-decision">
+                <div class="v2-shot v2-shot--cover v3-shot--themes"><img class="zoomable" src="ot-ai-screen-feed-of-themes.png" alt="Feed of Themes: the clinical themes a therapist can start from" data-cap="Pick a theme" width="430" height="932" loading="lazy"></div>
+                <h3 class="v2-decision__title">Start every session from a clinical theme</h3>
+                <dl class="v3-fc">
+                  <div class="v3-fc__row"><dt>Found</dt><dd>In group sessions, many difficulties came down to 4 main clinical&nbsp;themes.</dd></div>
+                  <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>Each session starts with picking a theme, so it has a focus from the first&nbsp;message.</dd></div>
+                </dl>
+              </article>
+              <article class="v2-decision">
+                <div class="v2-shot"><img class="zoomable" src="case-images/ot-decision-03-peer-feedback@2x.png" alt="Peer Feedback: a therapist asks where to start with a patient, and a peer replies." data-cap="Peer Feedback" width="740" height="720" loading="lazy"></div>
                 <h3 class="v2-decision__title">A peer community that keeps patients anonymous</h3>
                 <dl class="v3-fc">
                   <div class="v3-fc__row"><dt>Found</dt><dd>A bot alone wasn't enough for therapists to feel confident, and patient privacy made sharing&nbsp;risky.</dd></div>
-                  <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>Therapists can share a whole session with verified peers for feedback. Patients are never named, and therapists appear by first name and last&nbsp;initial.</dd></div>
+                  <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>Therapists share a session with verified peers. Patients are never&nbsp;named.</dd></div>
                 </dl>
-              </div>
-              <div class="v2-shot v2-shot--cover v3-shot--tall"><img class="zoomable" src="case-images/ot-decision-03-peer-feedback@2x.png" alt="Peer Feedback: a therapist asks where to start with a patient, and a peer replies." data-cap="Peer Feedback" width="740" height="720" loading="lazy"></div>
-            </article>
+              </article>
+            </div>
 
           </div>
 
           <div class="v3-dd">
-            <button class="v3-dd__bar" id="ot-dd2-bar" type="button" aria-expanded="false" aria-controls="ot-dd2"><span class="v3-dd__text"><span class="v3-dd__hook">The rest of the app, screen by screen</span><span class="v3-dd__meta">3 screens</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+            <button class="v3-dd__bar" id="ot-dd2-bar" type="button" aria-expanded="false" aria-controls="ot-dd2"><span class="v3-dd__text"><span class="v3-dd__hook">The app concept, screen by screen</span><span class="v3-dd__meta">6 screens</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
             <div class="v3-dd__panel" id="ot-dd2" role="region" aria-labelledby="ot-dd2-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
-              <p class="v3-dd__intro">The therapist's private profile, then where a case goes after the feed: to a peer, and into a&nbsp;conversation.</p>
               <ul class="v3-screens">
-                <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-profile-v3.png" alt="A therapist's own profile with full name, photo, specialty, experience and workplace, hidden from peers" data-cap="Own profile, hidden from peers" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">A therapist's own profile. Peers never see the full name or photo. The HMO needs them to verify who is using the&nbsp;app.</p></li>
+                <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-feed-of-themes.png" alt="Feed of Themes: the clinical themes a therapist can start from" data-cap="Pick a theme" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">The therapist picks a clinical&nbsp;theme.</p></li>
+                <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-knowledge-share.png" alt="Knowledge Share: a case shared in the chosen theme, with Analyze with AI and Peer Feedback buttons" data-cap="A case in that theme" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">A case in that theme can go to the AI or to&nbsp;peers.</p></li>
+                <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-chat.png?v=2x" alt="Chat with Amanda, the reflective AI, opening with a question" data-cap="Chat with Amanda" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">The chat with Amanda opens with a&nbsp;question.</p></li>
+                <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-profile-v3.png" alt="A therapist's own profile with full name, photo, specialty, experience and workplace, hidden from peers" data-cap="Own profile, hidden from peers" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">A therapist's own profile. Peers see only a first name and last initial, never the photo. The health provider uses the full profile to verify who is using the&nbsp;app.</p></li>
                 <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-peers-v2.png" alt="Peers listed by specialty" data-cap="Peers" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">Peers are listed by specialty, so a case reaches someone who knows the&nbsp;field.</p></li>
                 <li><div class="v2-shot"><img class="zoomable" src="ot-ai-screen-message-peer.png" alt="A one-to-one message with a peer about a case" data-cap="Message a peer" data-group="ot-app" width="430" height="932" loading="lazy"></div><p class="v3-screens__cap">A case can continue one to one, after the feedback&nbsp;thread.</p></li>
               </ul>
@@ -243,17 +246,7 @@
         <!-- 03 What held -->
         <section class="v3-chapter" aria-labelledby="ot-ch3">
           <h2 class="v3-chapter__head" id="ot-ch3"><span class="v3-chapter__title">What held</span></h2>
-          <p class="v3-chapter__text">The app became a ChatGPT agent, and the behaviour from the research carried over. In most of the 36 conversations, the agent asked first. The results were mixed: in some it stayed active and kept asking, and in others the therapist made little&nbsp;progress.</p>
-
-          <div class="v3-dd is-open">
-            <button class="v3-dd__bar" id="ot-dd3-bar" type="button" aria-expanded="true" aria-controls="ot-dd3"><span class="v3-dd__text"><span class="v3-dd__hook">What carried into the agent</span><span class="v3-dd__meta">36 conversations</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
-            <div class="v3-dd__panel" id="ot-dd3" role="region" aria-labelledby="ot-dd3-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
-              <p class="v3-dd__intro">What the agent kept from the&nbsp;research.</p>
-              <div class="v3-held">
-                <div class="v3-box"><p>All 36 were real conversations, each evaluated against 8 clinical&nbsp;rubrics.</p></div>
-              </div>
-            </div></div></div>
-          </div>
+          <p class="v3-chapter__text">The app became a ChatGPT agent, and the behavior from the research carried over. In most of the 36 conversations, the agent asked first. The results were mixed: in some it stayed active and kept asking, and in others the therapist made little&nbsp;progress.</p>
         </section>
 
         <!-- Footer -->
@@ -262,7 +255,7 @@
           <div class="v3-hl">
             <p class="v3-hl__label">What I'd do differently</p>
             <h2 class="v3-hl__title">I designed the whole app before we knew it would be&nbsp;built.</h2>
-            <p>The app screens were never built; it became a ChatGPT agent instead. Next time I'd write the conversation rules first and test them with therapists as scripted&nbsp;chats.</p>
+            <p>Only the ChatGPT agent was built. Next time I'd write the conversation rules first and test them with therapists as scripted&nbsp;chats.</p>
           </div>
         </section>
 

@@ -2499,3 +2499,24 @@ body.home-page { background: var(--background); color: var(--foreground); }
 /* project accent: the MRI site's own teal, darker on the light theme so text stays readable */
 .v3--mri { --accent: #2EDDD3; --accent-tint: rgba(46, 221, 211, 0.1); }
 [data-theme="light"] .v3--mri { --accent: #0F6B68; --accent-tint: rgba(15, 107, 104, 0.1); }
+
+/* lead with a quote (O.T AI): the therapist's words under the decision, the conversation beside them */
+.v3 .v3-lead--quote { grid-template-rows: auto auto; align-content: center; }
+.v3-lead--quote .v3-lead__text { align-self: end; }
+.v3-lead__quote { grid-column: 1; grid-row: 2; align-self: start; margin: 0; padding-top: 24px; border-top: 1px solid var(--border); }
+.v3-lead__quote .v3-quote { margin-bottom: 0; }
+.v3-lead--quote .v3-lead__main { grid-column: 2; grid-row: 1 / 3; display: grid; gap: 12px; }
+.v3-lead--quote .v3-lead__main .v2-shot { height: auto; }
+.v3-lead--quote .v2-shot img { border-radius: 14px; }
+.v3-minor .v2-shot:not(.v2-shot--cover) img { border-radius: 10px; }
+.v3-minor .v3-shot--themes { align-items: flex-start; background: #F0F1F6; } /* the app's own grey */
+.v3-minor .v3-shot--themes img { flex: none; width: 68%; height: auto; margin-top: -14.5%; } /* shows all 4 themes */
+@media (max-width: 900px) {
+  .v3 .v3-lead--quote { grid-template-rows: none; }
+  .v3-lead--quote .v3-lead__main { grid-column: 1; grid-row: 2; }
+  .v3-lead__quote { grid-row: 3; }
+}
+
+/* project accent: the O.T AI app's own blue */
+.v3--ot { --accent: #4FB3EC; --accent-tint: rgba(79, 179, 236, 0.12); }
+[data-theme="light"] .v3--ot { --accent: #0869AC; --accent-tint: rgba(8, 105, 172, 0.1); }
