@@ -276,7 +276,7 @@ img {
 .nav-link.active {
   color: var(--text-primary);
 }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .nav-link:hover {
   color: var(--text-primary);
 }
@@ -297,7 +297,7 @@ img {
 .nav-link.active::after {
   width: 100%;
 }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .nav-link:hover::after {
   width: 100%;
 }
@@ -322,7 +322,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .btn-icon:hover {
   background: var(--bg-card-hover);
   color: var(--text-primary);
@@ -346,7 +346,7 @@ img {
   cursor: pointer;
   transition: background-color 150ms ease;
 }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .theme-toggle-btn:hover { background: var(--muted); }
 }
 .theme-toggle-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -511,7 +511,7 @@ img {
   box-shadow: var(--shadow-md);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .btn-primary:hover {
   transform: translateY(-2px);
   box-shadow: var(--shadow-lg), 0 0 25px rgba(255, 255, 255, 0.3);
@@ -532,7 +532,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .btn-secondary:hover {
   background: var(--bg-card-hover);
   border-color: var(--text-primary);
@@ -590,7 +590,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .filter-btn:hover {
   color: var(--text-primary);
 }
@@ -660,7 +660,7 @@ img {
   position: relative;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .project-card:hover {
   transform: translateY(-6px);
   border-color: var(--border-medium);
@@ -682,7 +682,7 @@ img {
   transition: transform var(--transition-slow);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .project-card:hover .project-media img {
   transform: scale(1.04);
 }
@@ -742,7 +742,7 @@ img {
   transform: scale(1) !important;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .project-card:hover .project-overlay-btn {
   opacity: 1;
   transform: scale(1.1) !important;
@@ -897,7 +897,7 @@ img {
   transition: transform 0.2s ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .play-center-btn:hover {
   transform: translate(-50%, -50%) scale(1.1);
 }
@@ -943,7 +943,7 @@ img {
   transition: color 0.2s ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .video-ctrl-btn:hover {
   color: #ffffff;
 }
@@ -1167,7 +1167,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .skill-tag:hover {
   border-color: var(--accent-primary);
   color: var(--accent-primary);
@@ -1185,7 +1185,7 @@ img {
   transition: border-color var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .exp-card:hover {
   border-color: var(--border-medium);
 }
@@ -1270,7 +1270,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .contact-email-link:hover {
   color: var(--accent-primary);
   border-bottom-color: transparent;
@@ -1299,7 +1299,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .social-btn:hover {
   background: var(--bg-card-hover);
   border-color: var(--text-primary);
@@ -1388,7 +1388,7 @@ img {
   cursor: pointer;
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .modal-close-btn:hover {
   background: #ffffff;
   color: #141414;
@@ -1626,7 +1626,7 @@ img {
   transition: color var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast), transform var(--transition-fast);
 }
 
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .chip-btn:hover {
   background: rgba(59, 130, 246, 0.3);
   color: #ffffff;
@@ -1879,7 +1879,7 @@ img {
 .cs-more:focus-visible {
   text-decoration-color: currentColor;
 }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .cs-more:hover {
   text-decoration-color: currentColor;
 }
@@ -1915,7 +1915,7 @@ img {
 .v2-breadcrumb { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; font: 500 14px/20px var(--font-sans); color: var(--muted-foreground); }
 .v2-breadcrumb a { color: var(--muted-foreground); transition: color var(--transition-fast); }
 .v2-breadcrumb a:focus-visible { color: var(--foreground); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v2-breadcrumb a:hover { color: var(--foreground); }
 }
 .v2-breadcrumb [aria-current] { color: var(--foreground); }
@@ -1957,11 +1957,11 @@ img {
   transition: background-color var(--transition-fast), opacity var(--transition-fast), border-color var(--transition-fast);
 }
 .v2-btn--primary { background: var(--primary); color: var(--primary-foreground); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v2-btn--primary:hover { opacity: 0.88; }
 }
 .v2-btn--outline { background: transparent; border-color: var(--foreground); color: var(--foreground); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v2-btn--outline:hover { background: var(--muted); }
 }
 .v2-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -2106,7 +2106,7 @@ body.v2-site { background: var(--background); }
   transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
 }
 .v2-live:focus-visible { color: var(--foreground); text-decoration-color: currentColor; }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v2-live:hover { color: var(--foreground); text-decoration-color: currentColor; }
 }
 .v2-show-phone { display: none; }
@@ -2188,7 +2188,7 @@ body.v2-site { background: var(--background); }
 
 /* --- Buttons (08 s1): outline next button, pressed state, focus ring; no shadows --- */
 .v3 .v2-btn--outline { border-color: var(--border); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v3 .v2-btn--outline:hover { border-color: var(--foreground); background: transparent; }
 }
 .v3 .v2-btn:active { transform: scale(0.97); }
@@ -2202,7 +2202,7 @@ body.v2-site { background: var(--background); }
   background: none; border: 0; border-radius: 12px; color: var(--foreground); text-align: left; cursor: pointer; font: inherit;
   transition: background-color var(--transition-fast);
 }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .v3-dd__bar:hover { background: var(--muted); }
 }
 .v3-dd__bar:active { transform: translateY(1px); }
@@ -2361,7 +2361,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .home-chip__skill { font: 500 14px/20px var(--font-sans); color: var(--foreground); }
 .home-chip__where { font: 500 12px/20px var(--font-sans); color: var(--muted-foreground); }
 .home-chip a { color: var(--muted-foreground); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; border-radius: 4px; transition: color var(--transition-fast), text-decoration-color var(--transition-fast); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .home-chip a:hover { color: var(--foreground); text-decoration-color: currentColor; }
 }
 .home-chip a:active { color: var(--foreground); }
@@ -2371,7 +2371,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .home-h2 { margin-bottom: 24px; font: 700 30px/36px var(--font-sans); letter-spacing: -0.025em; color: var(--foreground); }
 .home-cards { display: grid; gap: 24px; }
 .home-card { position: relative; background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; transition: border-color var(--transition-fast); }
-@media (hover: hover) and (pointer: fine) {
+@media (any-hover: hover) and (any-pointer: fine) {
   .home-card:hover { border-color: var(--muted-foreground); }
 }
 .home-card:active { transform: translateY(1px); }
@@ -2597,7 +2597,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .home-also { margin-top: 16px; }
 .home-skills a { color: var(--foreground); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; border-radius: 4px; transition: text-decoration-color var(--transition-fast); }
 .home-skills a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-@media (hover: hover) and (pointer: fine) { .home-skills a:hover { text-decoration-color: currentColor; } }
+@media (any-hover: hover) and (any-pointer: fine) { .home-skills a:hover { text-decoration-color: currentColor; } }
 
 .home-cards__pair { display: grid; gap: 24px; }
 .home-card--lead .home-card__name { font-size: 24px; line-height: 32px; }
@@ -2704,7 +2704,7 @@ a:focus-visible { border-radius: 4px; }
 /* Menu link underline grows with transform, not width */
 .nav-link::after { width: 100%; transform: scaleX(0); transform-origin: left; transition: transform var(--transition-fast); }
 .nav-link.active::after { transform: scaleX(1); }
-@media (hover: hover) and (pointer: fine) { .nav-link:hover::after { transform: scaleX(1); } }
+@media (any-hover: hover) and (any-pointer: fine) { .nav-link:hover::after { transform: scaleX(1); } }
 
 /* Phone and tablet header: theme button always in reach, solid menu panel */
 .nav-toggle svg { display: block; }
@@ -2731,7 +2731,7 @@ a:focus-visible { border-radius: 4px; }
 
 /* Image viewer: one copy for all pages */
 .zoomable { cursor: zoom-in; transition: opacity 150ms ease; }
-@media (hover: hover) and (pointer: fine) { .zoomable:hover { opacity: 0.86; } .lb__btn:hover { background: #2a2a2e; } }
+@media (any-hover: hover) and (any-pointer: fine) { .zoomable:hover { opacity: 0.86; } .lb__btn:hover { background: #2a2a2e; } }
 .lb { position: fixed; inset: 0; z-index: 9999; display: none; flex-direction: column; align-items: center; justify-content: center; padding: 64px 24px 24px; background: #000; color: #fafafa; }
 .lb.on { display: flex; animation: lb-in 200ms var(--ease-out); }
 @keyframes lb-in { from { opacity: 0; transform: scale(0.97); } }
@@ -2752,3 +2752,15 @@ a:focus-visible { border-radius: 4px; }
 .notice .v2-btn { flex: none; }
 @keyframes notice-in { from { opacity: 0; transform: translate(-50%, 8px); } }
 @media (prefers-reduced-motion: reduce) { .lb.on, .notice { animation: none; } .lb__btn:active { transform: none; } }
+
+/* ==========================================================================
+   Button hover states, clearly visible
+   Laptops with a touch screen report touch as the main pointer, so hover is
+   gated by any-hover (a mouse or trackpad is present), not by hover.
+   ========================================================================== */
+:root { --accent-strong-hover: #4F6BBA; }            /* dark: lighter, white text 5.1:1 */
+[data-theme="light"] { --accent-strong-hover: #324A8C; } /* light: darker, white text 8.4:1 */
+@media (any-hover: hover) and (any-pointer: fine) {
+  .v2-btn--primary:hover, .v3 .v2-btn--primary:hover { opacity: 1; background: var(--accent-strong-hover); }
+  .v2-btn--outline:hover, .v3 .v2-btn--outline:hover { background: var(--muted); border-color: var(--foreground); }
+}
