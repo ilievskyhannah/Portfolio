@@ -2414,7 +2414,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
   .home { padding-top: calc(32px + var(--v2-nav-h, 72px)); }
   .home-intro__grid { grid-template-columns: minmax(0, 1fr) 300px; }
   .home-portrait { width: 300px; }
-  .home-work { margin-top: -40px; }
+  .home-skills, .home-work { margin-top: -40px; }
 }
 
 /* anchor targets stop below the sticky header */
