@@ -2520,3 +2520,49 @@ body.home-page { background: var(--background); color: var(--foreground); }
 /* project accent: the O.T AI app's own blue */
 .v3--ot { --accent: #4FB3EC; --accent-tint: rgba(79, 179, 236, 0.12); }
 [data-theme="light"] .v3--ot { --accent: #0869AC; --accent-tint: rgba(8, 105, 172, 0.1); }
+
+/* ==========================================================================
+   Home hierarchy: three strengths with proof, then one large project and two smaller ones
+   ========================================================================== */
+.home-strengths { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.home-strengths li { padding-top: 12px; border-top: 1px solid var(--border); }
+.home-strength__name { font: 700 20px/28px var(--font-sans); letter-spacing: -0.01em; color: var(--foreground); }
+.home-strength__proof, .home-also { font: 400 14px/22px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
+.home-also { margin-top: 16px; }
+.home-skills a { color: var(--foreground); text-decoration: underline; text-decoration-color: var(--border); text-underline-offset: 3px; border-radius: 4px; transition: text-decoration-color var(--transition-fast); }
+.home-skills a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .home-skills a:hover { text-decoration-color: currentColor; } }
+
+.home-cards__pair { display: grid; gap: 24px; }
+.home-card--lead .home-card__name { font-size: 30px; line-height: 38px; letter-spacing: -0.02em; }
+@media (min-width: 901px) {
+  .home-cards__pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-cards__pair .home-card { display: flex; flex-direction: column; }
+  /* both previews share one height; the artwork sits on the same panel colour */
+  .home-cards__pair .home-card__hero { aspect-ratio: 342 / 287; display: flex; align-items: center; }
+  .home-cards__pair .home-card__hero picture { width: 100%; }
+  .home-cards__pair .home-card__name { font-size: 20px; line-height: 28px; }
+  .home-cards__pair .home-card__info { flex: 1; flex-direction: column; align-items: flex-start; gap: 20px; padding: 20px 24px 24px; }
+  .home-cards__pair .home-card__text { flex: none; }
+  /* numbers line up across the two cards, and so do the links at the bottom */
+  .home-cards__pair .home-card__side { flex: 1; grid-template-rows: auto 1fr; justify-items: start; }
+  .home-cards__pair .home-card__more { align-self: end; }
+}
+@media (max-width: 640px) {
+  /* the portrait sits beside a two-line name, so the first project starts sooner */
+  .home { gap: 48px; }
+  .home-intro__grid { position: relative; }
+  .home-portrait { position: absolute; top: 0; right: 24px; width: 104px; }
+  .home-portrait figcaption { display: none; }
+  .home-name { max-width: 200px; }
+  .home-skills { margin-top: -8px; }
+  .home-work { margin-top: -16px; }
+  .home-label { margin-bottom: 8px; }
+  .home-strengths { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .home-strengths li { padding-top: 8px; }
+  .home-strength__name { font-size: 16px; line-height: 24px; }
+  .home-also { margin-top: 8px; }
+  .home-cards__pair { gap: 24px; }
+  .home-card--lead .home-card__name { font-size: 24px; line-height: 32px; }
+}
+@media (pointer: coarse) { .home-skills a { padding-block: 14px; margin-block: -14px; } } /* 44px tap area, same line height */
