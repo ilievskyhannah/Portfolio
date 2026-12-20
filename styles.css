@@ -2321,7 +2321,7 @@ body.home-page { background: var(--background); color: var(--foreground); }
 .home-card__line { font: 400 15px/24px var(--font-sans); color: var(--muted-foreground); text-wrap: pretty; }
 .home-card__side { flex: none; display: grid; justify-items: end; gap: 12px; }
 .home-card__stats { display: flex; gap: 24px; margin: 0; }
-.home-card__stats > div { display: flex; flex-direction: column-reverse; }
+.home-card__stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
 .home-card__stats dt { font: 500 12px/20px var(--font-sans); color: var(--muted-foreground); }
 .home-card__stats dd { margin: 0; font: 700 20px/28px var(--font-sans); color: var(--accent); white-space: nowrap; }
 .home-card__more { font: 500 14px/20px var(--font-sans); color: var(--foreground); }
