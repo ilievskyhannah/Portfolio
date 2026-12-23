@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design system | Hannah Ilievsky</title>
+  <meta name="description" content="The colors, type, spacing and components behind Hannah Ilievsky's portfolio.">
+  <meta name="robots" content="noindex">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="favicon-180.png">
+  
+  <!-- Fonts: Satoshi & Azeret Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@1&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <!-- Saved theme before the first paint, so the page never flashes the other one -->
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="design-system.css">
+  
+  <!-- JavaScript -->
+  <script src="script.js" defer></script>
+  <script src="design-system.js" defer></script>
+</head>
+<body class="case-study-page v2-site">
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== -->
+  <header class="navbar-wrapper scrolled">
+    <div class="container">
+      <nav class="navbar" aria-label="Main Navigation">
+        
+        <a href="index.html" class="nav-brand">
+          <div class="brand-avatar">
+            <div style="width:100%;height:100%;border-radius:50%;background:#1e293b;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--font-heading);font-size:14px;">HI</div>
+          </div>
+          <span class="brand-logo-text">Hannah Ilievsky</span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true" focusable="false"><path class="nav-toggle__open" d="M3 6h14M3 10h14M3 14h14"/><path class="nav-toggle__close" d="M5 5l10 10M15 5L5 15"/></svg></button>
+
+        <div class="nav-menu" id="nav-menu">
+          <a href="index.html#work" class="nav-link">Work</a>
+          <a href="index.html#about" class="nav-link">About</a>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+          <a href="Hannah-Ilievsky-CV.pdf" class="nav-link" download>Download CV</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="theme-toggle-btn" id="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+            <svg class="theme-icon theme-icon--sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            <svg class="theme-icon theme-icon--moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+        </div>
+
+      </nav>
+    </div>
+  </header>
+
+  <div class="v2-page v2-page--under-nav v3">
+    <div class="v2-container">
+      <div class="v2-topbar">
+        <nav class="v2-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html#work">← Work</a><span aria-hidden="true">/</span><span aria-current="page">Design system</span>
+        </nav>
+      </div>
+
+      <main class="v2-sections ds">
+        <header class="v2-intro">
+          <h1 class="v2-title">Design <span class="title-end">system</span></h1>
+          <p class="v2-lead">The colors, type, spacing and components behind this portfolio. Use the theme button at the top to see both&nbsp;modes.</p>
+        </header>
+
+        <section class="v3-chapter" aria-labelledby="ds-color">
+          <h2 class="v3-chapter__head" id="ds-color"><span class="v3-chapter__title">Color</span></h2>
+          <p class="v3-chapter__text">Dark mode is near black, light mode is warm paper. Blue is for buttons, numbers and short labels, never for&nbsp;paragraphs.</p>
+          <h3 class="ds-sub">Surfaces</h3>
+          <ul class="ds-swatches">
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--background" style="background:var(--background)"></span><span class="ds-name">Background</span><code class="ds-value" data-for="--background"></code><span class="ds-use">The page</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--card" style="background:var(--card)"></span><span class="ds-name">Card</span><code class="ds-value" data-for="--card"></code><span class="ds-use">Cards and drop-downs</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--muted" style="background:var(--muted)"></span><span class="ds-name">Muted</span><code class="ds-value" data-for="--muted"></code><span class="ds-use">Drop-down hover</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--border" style="background:var(--border)"></span><span class="ds-name">Border</span><code class="ds-value" data-for="--border"></code><span class="ds-use">Card and button outlines</span></li>
+          </ul>
+          <h3 class="ds-sub">Text</h3>
+          <ul class="ds-swatches">
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--foreground" style="background:var(--foreground)"></span><span class="ds-name">Foreground</span><code class="ds-value" data-for="--foreground"></code><span class="ds-use">Titles and main text</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--muted-foreground" style="background:var(--muted-foreground)"></span><span class="ds-name">Muted text</span><code class="ds-value" data-for="--muted-foreground"></code><span class="ds-use">Paragraphs and labels</span></li>
+          </ul>
+          <h3 class="ds-sub">Blue</h3>
+          <ul class="ds-swatches">
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--accent" style="background:var(--accent)"></span><span class="ds-name">Accent</span><code class="ds-value" data-for="--accent"></code><span class="ds-use">Numbers, short labels, focus ring</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--accent-strong" style="background:var(--accent-strong)"></span><span class="ds-name">Button</span><code class="ds-value" data-for="--accent-strong"></code><span class="ds-use">Main button</span></li>
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--accent-strong-hover" style="background:var(--accent-strong-hover)"></span><span class="ds-name">Button hover</span><code class="ds-value" data-for="--accent-strong-hover"></code><span class="ds-use">Main button, under the mouse</span></li>
+          </ul>
+          <h3 class="ds-sub">One accent for each project</h3>
+          <ul class="ds-swatches">
+            <li class="ds-swatch "><span class="ds-swatch__chip" data-token="--accent" style="background:var(--accent)"></span><span class="ds-name">Facts Commando</span><code class="ds-value" data-for="--accent"></code><span class="ds-use">The site blue</span></li>
+            <li class="ds-swatch v3--mri"><span class="ds-swatch__chip" data-token="--accent" style="background:var(--accent)"></span><span class="ds-name">MRI Center</span><code class="ds-value" data-for="--accent"></code><span class="ds-use">Teal</span></li>
+            <li class="ds-swatch v3--ot"><span class="ds-swatch__chip" data-token="--accent" style="background:var(--accent)"></span><span class="ds-name">O.T AI</span><code class="ds-value" data-for="--accent"></code><span class="ds-use">Light blue</span></li>
+          </ul>
+        </section>
+
+        <section class="v3-chapter" aria-labelledby="ds-type">
+          <h2 class="v3-chapter__head" id="ds-type"><span class="v3-chapter__title">Type</span></h2>
+          <p class="v3-chapter__text">Satoshi for almost everything. Azeret Mono is only for the introduction under a page&nbsp;title.</p>
+          <ul class="ds-list">
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">72px</span><span class="ds-use">Name on the home page</span></span><span class="ds-type__sample ds-type__sample--72">Hannah Ilievsky</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">48px</span><span class="ds-use">Case study title</span></span><span class="ds-type__sample ds-type__sample--48">MRI Center</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">36px</span><span class="ds-use">Case study title on phones</span></span><span class="ds-type__sample ds-type__sample--36">O.T AI Platform</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">30px</span><span class="ds-use">Section title, big numbers</span></span><span class="ds-type__sample ds-type__sample--30">What I decided</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">24px</span><span class="ds-use">Main decision title</span></span><span class="ds-type__sample ds-type__sample--24">A personal profile for every user</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">20px</span><span class="ds-use">Smaller titles</span></span><span class="ds-type__sample ds-type__sample--20">Reporting from inside the profile</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">18px</span><span class="ds-use">Quotes</span></span><span class="ds-type__sample ds-type__sample--18">I look critically at the posts you send</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">16px</span><span class="ds-use">Paragraphs</span></span><span class="ds-type__sample ds-type__sample--16">Researchers now book scan time on their own.</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">14px</span><span class="ds-use">Buttons and labels</span></span><span class="ds-type__sample ds-type__sample--14">Read the case study</span></li>
+            <li class="ds-type"><span class="ds-type__meta"><span class="ds-name">12px</span><span class="ds-use">Notes and captions</span></span><span class="ds-type__sample ds-type__sample--12">Recurring booking questions</span></li>
+          </ul>
+        </section>
+
+        <section class="v3-chapter" aria-labelledby="ds-space">
+          <h2 class="v3-chapter__head" id="ds-space"><span class="v3-chapter__title">Spacing</span></h2>
+          <p class="v3-chapter__text">Eight steps. The closer two things belong together, the smaller the space between&nbsp;them.</p>
+          <ul class="ds-list">
+            <li class="ds-space"><span class="ds-name">4px</span><span class="ds-space__bar" style="width:4px"></span><span class="ds-use">A title and the line under it</span></li>
+            <li class="ds-space"><span class="ds-name">8px</span><span class="ds-space__bar" style="width:8px"></span><span class="ds-use">Icon and label in a button</span></li>
+            <li class="ds-space"><span class="ds-name">12px</span><span class="ds-space__bar" style="width:12px"></span><span class="ds-use">Between buttons</span></li>
+            <li class="ds-space"><span class="ds-name">16px</span><span class="ds-space__bar" style="width:16px"></span><span class="ds-use">Between cards</span></li>
+            <li class="ds-space"><span class="ds-name">24px</span><span class="ds-space__bar" style="width:24px"></span><span class="ds-use">Inside cards</span></li>
+            <li class="ds-space"><span class="ds-name">32px</span><span class="ds-space__bar" style="width:32px"></span><span class="ds-use">Between text columns</span></li>
+            <li class="ds-space"><span class="ds-name">64px</span><span class="ds-space__bar" style="width:64px"></span><span class="ds-use">Between sections on phones</span></li>
+            <li class="ds-space"><span class="ds-name">96px</span><span class="ds-space__bar" style="width:96px"></span><span class="ds-use">Between sections on desktop</span></li>
+          </ul>
+        </section>
+
+        <section class="v3-chapter" aria-labelledby="ds-radius">
+          <h2 class="v3-chapter__head" id="ds-radius"><span class="v3-chapter__title">Corners</span></h2>
+          <ul class="ds-radii">
+            <li class="ds-radius"><span class="ds-radius__box" style="border-radius:8px"></span><span class="ds-name">8px</span><span class="ds-use">Buttons</span></li>
+            <li class="ds-radius"><span class="ds-radius__box" style="border-radius:12px"></span><span class="ds-name">12px</span><span class="ds-use">Cards and drop-downs</span></li>
+            <li class="ds-radius"><span class="ds-radius__box" style="border-radius:14px"></span><span class="ds-name">14px</span><span class="ds-use">Phone screens</span></li>
+            <li class="ds-radius"><span class="ds-radius__box" style="border-radius:999px"></span><span class="ds-name">Full</span><span class="ds-use">Menu</span></li>
+          </ul>
+        </section>
+
+        <section class="v3-chapter" aria-labelledby="ds-buttons">
+          <h2 class="v3-chapter__head" id="ds-buttons"><span class="v3-chapter__title">Buttons</span></h2>
+          <p class="v3-chapter__text">Blue for the main action, outline for the rest. Every button is at least 44px tall, so it is easy to tap on a&nbsp;phone.</p>
+          <div class="ds-states" role="img" aria-label="The main button and the outline button in four states: default, hover, pressed and keyboard focus">
+            <div class="ds-state"><span class="ds-use">Default</span><span class="v2-btn v2-btn--primary ">Email me</span><span class="v2-btn v2-btn--outline ">Download CV</span></div>
+            <div class="ds-state"><span class="ds-use">Hover</span><span class="v2-btn v2-btn--primary is-hover">Email me</span><span class="v2-btn v2-btn--outline is-hover">Download CV</span></div>
+            <div class="ds-state"><span class="ds-use">Pressed</span><span class="v2-btn v2-btn--primary is-pressed">Email me</span><span class="v2-btn v2-btn--outline is-pressed">Download CV</span></div>
+            <div class="ds-state"><span class="ds-use">Keyboard focus</span><span class="v2-btn v2-btn--primary is-focus">Email me</span><span class="v2-btn v2-btn--outline is-focus">Download CV</span></div>
+          </div>
+        </section>
+
+        <section class="v3-chapter" aria-labelledby="ds-components">
+          <h2 class="v3-chapter__head" id="ds-components"><span class="v3-chapter__title">Components</span></h2>
+
+          <h3 class="ds-sub">Number card</h3>
+          <p class="v3-chapter__text">The small line says where the number comes&nbsp;from.</p>
+          <div class="v2-stats">
+            <div class="v2-stat"><p class="v2-stat__label">Recurring booking questions</p><p class="v2-stat__value">12+ → 0</p><p class="v2-stat__note">As reported by the&nbsp;director</p></div>
+          </div>
+
+          <h3 class="ds-sub">Decision card</h3>
+          <p class="v3-chapter__text">What I found, what I chose, and what it&nbsp;cost.</p>
+          <article class="v2-decision">
+            <h4 class="v2-decision__title">A personal profile for every user</h4>
+            <dl class="v3-fc">
+              <div class="v3-fc__row"><dt>Found</dt><dd>Users wanted posts that matched their beliefs, and proof their sharing mattered. The platform knew nothing about&nbsp;them.</dd></div>
+              <div class="v3-fc__row v3-fc__row--chose"><dt>Chose</dt><dd>Sign-up, sharing preferences and a profile that shows each user's impact. It added a step before the first post, and we accepted&nbsp;that.</dd></div>
+            </dl>
+          </article>
+
+          <h3 class="ds-sub">Drop-down</h3>
+          <p class="v3-chapter__text">Keeps the detail for people who want it. Closed by&nbsp;default.</p>
+          <div class="v3-dd">
+            <button class="v3-dd__bar" id="ds-dd-bar" type="button" aria-expanded="false" aria-controls="ds-dd"><span class="v3-dd__text"><span class="v3-dd__hook">Open me</span><span class="v3-dd__meta">200ms</span></span><svg class="v3-dd__chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6l4 4 4-4"/></svg></button>
+            <div class="v3-dd__panel" id="ds-dd" role="region" aria-labelledby="ds-dd-bar"><div class="v3-dd__inner"><div class="v3-dd__body">
+              <p class="v3-dd__intro">The arrow turns and the panel opens. If someone has asked their device for less motion, it opens at&nbsp;once.</p>
+            </div></div></div>
+          </div>
+
+          <h3 class="ds-sub">Screenshot</h3>
+          <p class="v3-chapter__text">Every screen opens larger on a tap, or with the Enter&nbsp;key.</p>
+          <div class="v2-shot ds-shot"><img class="zoomable" src="case-images/Personal_Profile.png?v=2x" alt="Facts Commando personal profile with comments, shares and the user's impact" data-cap="Facts Commando, personal profile" width="393" height="886" loading="lazy"></div>
+        </section>
+
+        <footer class="v2-actions">
+          <a class="v2-btn v2-btn--primary" href="index.html#work">See the work</a>
+          <a class="v2-btn v2-btn--outline" href="mailto:ilievskyhannah@gmail.com">Email me</a>
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span>© 2026 Hannah Ilievsky. All rights reserved.</span>
+        <div style="display:flex; gap:24px;">
+          <a href="index.html#work">Work</a>
+          <a href="index.html#about">About</a>
+          <a href="mailto:ilievskyhannah@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

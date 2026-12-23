@@ -1,0 +1,46 @@
+/* Layout for design-system.html only. Colors, buttons and cards come from styles.css,
+   so the page always shows what the site really uses. */
+.ds ul { list-style: none; margin: 0; padding: 0; }
+.ds-sub { margin-top: 16px; font: 700 20px/28px var(--font-sans); letter-spacing: -0.025em; color: var(--foreground); }
+.ds-name { font: 500 14px/20px var(--font-sans); color: var(--foreground); }
+.ds-value, .ds-use { font: 500 12px/20px var(--font-sans); color: var(--muted-foreground); }
+
+.ds-swatches, .ds-radii { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 24px 16px; }
+.ds-swatch, .ds-radius { display: grid; align-content: start; }
+.ds-swatch__chip { height: 96px; margin-bottom: 8px; border: 1px solid var(--border); border-radius: 12px; }
+
+.ds-type { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--border); }
+.ds-type__meta { display: grid; }
+.ds-type__sample { color: var(--foreground); overflow-wrap: anywhere; }
+.ds-type__sample--72 { font: 700 72px/76px var(--font-sans); }
+.ds-type__sample--48 { font: 700 48px/52px var(--font-sans); }
+.ds-type__sample--36 { font: 700 36px/44px var(--font-sans); }
+.ds-type__sample--30 { font: 700 30px/36px var(--font-sans); }
+.ds-type__sample--24 { font: 700 24px/32px var(--font-sans); }
+.ds-type__sample--20 { font: 700 20px/28px var(--font-sans); }
+.ds-type__sample--18 { font: 400 18px/28px var(--font-sans); }
+.ds-type__sample--16 { font: 400 16px/28px var(--font-sans); }
+.ds-type__sample--14 { font: 500 14px/20px var(--font-sans); }
+.ds-type__sample--12 { font: 500 12px/20px var(--font-sans); }
+.ds-type__sample--72, .ds-type__sample--48, .ds-type__sample--36, .ds-type__sample--30, .ds-type__sample--24, .ds-type__sample--20 { letter-spacing: -0.025em; }
+
+.ds-space { display: grid; grid-template-columns: 56px 96px minmax(0, 1fr); gap: 16px; align-items: center; padding: 8px 0; }
+.ds-space__bar { height: 16px; background: var(--accent); }
+.ds-radius__box { width: 96px; height: 64px; margin-bottom: 8px; background: var(--card); border: 1px solid var(--muted-foreground); }
+
+/* button states, drawn still; they repeat the real rules in styles.css */
+.ds-states { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; }
+.ds-state { display: grid; gap: 12px; justify-items: start; align-content: start; }
+.ds-state .v2-btn { pointer-events: none; }
+.v3 .ds-state .v2-btn--primary.is-hover { background: var(--accent-strong-hover); }
+.v3 .ds-state .v2-btn--outline.is-hover { background: var(--btn-outline-hover); border-color: var(--foreground); }
+.ds-state .v2-btn.is-pressed { transform: scale(0.97); }
+.ds-state .v2-btn.is-focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.ds .ds-shot { height: 480px; padding: 24px; }
+.ds .ds-shot img { border-radius: 14px; }
+
+@media (max-width: 640px) {
+  .ds-swatches, .ds-radii, .ds-states { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ds-type { grid-template-columns: 1fr; gap: 8px; }
+}
